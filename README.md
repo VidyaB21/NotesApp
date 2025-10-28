@@ -61,4 +61,4 @@ git clone https://github.com/yourusername/NotesApp.git
 # Open in Android Studio
 # Let Gradle sync, then run the app on emulator or device
 🙋‍♂ Author
-Made with ❤ by Nimish Nirmal
+Made with ❤ by Vidya Bag
